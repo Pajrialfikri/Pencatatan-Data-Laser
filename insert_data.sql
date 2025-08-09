@@ -1,0 +1,6 @@
+INSERT INTO laser_shoots (tanggal, nama_pasien, no_rm, nama_bc, nama_dokter, jenis_laser, bagian, shoot_terpakai, keterangan, penjelasan, created_at, updated_at) VALUES
+('2024-01-15', 'Sarah Johnson', 'RM001', 'Beautician A', 'Dr. Smith', 'IPL', 'Wajah', 150, 'IPL Treatment', 'Perawatan untuk menghilangkan flek hitam', datetime('now'), datetime('now')),
+('2024-01-16', 'Michael Chen', 'RM002', 'Beautician B', 'Dr. Johnson', 'HIFU', 'Betis', 200, 'Hair Removal', 'Penghilangan bulu kaki', datetime('now'), datetime('now')),
+('2024-01-17', 'Emily Davis', 'RM003', 'Beautician C', 'Dr. Williams', 'PICO', 'Tangan', 120, 'Skin Rejuvenation', 'Peremajaan kulit tangan', datetime('now'), datetime('now')),
+('2024-01-18', 'David Wilson', 'RM004', 'Beautician A', 'Dr. Brown', 'CO2', 'Leher', 180, 'Anti-aging', 'Perawatan anti penuaan', datetime('now'), datetime('now')),
+('2024-01-19', 'Lisa Anderson', 'RM005', 'Beautician B', 'Dr. Davis', 'IPL', 'Wajah', 160, 'Acne Treatment', 'Perawatan jerawat', datetime('now'), datetime('now')); 
